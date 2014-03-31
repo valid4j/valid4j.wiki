@@ -83,9 +83,9 @@ This would upload signed artifacts of pom, jar, sources-jar and javadocs-jar to 
 
   1. Update the pom with the new release version. Commit and tag everything in the repository.
   
-    `mvn versions:set -DnewVersion=<A.B.C>`
-    `git commit -am "Release version A.B.C"`
-    `git tag -a vA.B.C -m "Release version A.B.C"`
+    `mvn versions:set -DnewVersion=<A.B.C>
+    git commit -am "Release version A.B.C"
+    git tag -a vA.B.C -m "Release version A.B.C"`
 
   2. Build, and sign all artifacts (including pom, jar, sources-jar, javadocs-jar). 
 
