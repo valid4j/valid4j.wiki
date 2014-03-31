@@ -83,21 +83,24 @@ This would upload signed artifacts of pom, jar, sources-jar and javadocs-jar to 
 
   1. Update the pom with the new release version. Commit and tag everything in the repository.
   
-    mvn versions:set -DnewVersion=<A.B.C>
-    git commit -am "Release version A.B.C"
-    git tag -a vA.B.C -m "Release version A.B.C"
+    `mvn versions:set -DnewVersion=<A.B.C>`
+    `git commit -am "Release version A.B.C"`
+    `git tag -a vA.B.C -m "Release version A.B.C"`
 
   2. Build, and sign all artifacts (including pom, jar, sources-jar, javadocs-jar). 
+
   Deploy them to [Sonatype OSS repository](https://oss.sonatype.org/index.html#nexus-search;quick~org.valid4j).
   (Since the version is *not* a snapshot version, the artifacts will now be deployed into staging area.)
 
-    mvn deploy -Prelease
+    `mvn deploy -Prelease`
   
   3. Create the release on GitHub.
+
   Navigate to Releases and create new release using the version tag created earlier.
   
   4. Release artifacts from staging
-  Log in to {{{https://oss.sonatype.org/index.html#nexus-search;quick~org.valid4j}Sonatype OSS repository}}.
+
+  Log in to [Sonatype OSS repository](https://oss.sonatype.org/index.html#nexus-search;quick~org.valid4j).
   Test your staged artifacts.
   Move the release from staging to production.
   
