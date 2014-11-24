@@ -89,6 +89,8 @@ This would upload signed artifacts of pom, jar, sources-jar and javadocs-jar to 
 
     `git tag -a vA.B.C -m "Release version A.B.C"`
 
+    `git push`
+
   2. Build, and sign all artifacts (including pom, jar, sources-jar, javadocs-jar). 
 
   Deploy them to [Sonatype OSS repository](https://oss.sonatype.org/index.html#nexus-search;quick~org.valid4j).
@@ -103,6 +105,5 @@ This would upload signed artifacts of pom, jar, sources-jar and javadocs-jar to 
   4. Release artifacts from staging
 
   Log in to [Sonatype OSS repository](https://oss.sonatype.org/index.html#nexus-search;quick~org.valid4j).
-  Test your staged artifacts.
-  Move the release from staging to production.
+  Browse the staging repositories, search for org.valid4j. Select the current (open) staging repository for valid4j. Test your staged artifacts (eg manually download and test them). When satisfied, select the repository, close it, release it. Make sure the new version is available as a release.
   
