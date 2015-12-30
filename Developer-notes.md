@@ -28,7 +28,7 @@ Use maven to deploy site.
     mvn site-deploy
 
 This is the same as commit and push site to the github branch `gh-pages`.
-Site will be available at [helsing.github.io/valid4j](http://helsing.github.io/valid4j/).
+Site will be available at [valid4j.github.io/valid4j](http://valid4j.github.io/valid4j/).
 
 # Generate all artifacts and sign them
 
