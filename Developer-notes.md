@@ -98,12 +98,12 @@ This would upload signed artifacts of pom, jar, sources-jar and javadocs-jar to 
 
     `mvn deploy -Prelease`
   
-  3. Create the release on GitHub.
-
-  Navigate to Releases and create new release using the version tag created earlier.
-  
-  4. Release artifacts from staging
+  3. Release artifacts from staging
 
   Log in to [Sonatype OSS repository](https://oss.sonatype.org/index.html#nexus-search;quick~org.valid4j).
   Browse the staging repositories, search for org.valid4j. Select the current (open) staging repository for valid4j. Test your staged artifacts (eg manually download and test them). When satisfied, select the repository, close it, release it. Make sure the new version is available as a release.
+
+  4. Create the release on GitHub.
+
+  Navigate to Releases and create and tag the new release using the version tag created earlier.
   
